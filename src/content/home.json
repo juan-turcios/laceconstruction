@@ -1,0 +1,169 @@
+{
+  "seo": {
+    "title": "General Contractor in Maryland & D.C. | LACE Construction",
+    "description": "Licensed and insured general contractor in Gaithersburg, MD. Kitchen, bathroom and basement remodeling, home additions and commercial build-outs. Free estimates."
+  },
+  "hero": {
+    "background": "/images/home/hero-bg.jpg",
+    "eyebrow": "Remodeling & Construction Experts",
+    "title": "Home Remodeling & Construction Services in Maryland",
+    "paragraphs": [
+      "Residential remodeling services including kitchen remodeling, bathroom renovations, home additions, and basement finishing across Maryland.",
+      "We work alongside architects and engineers to ensure every detail is carefully planned and executed. From design coordination to securing all required permits, we handle the entire process for your new home."
+    ],
+    "subtitle": "We specialize in the following home improvement services:",
+    "cards": [
+      {
+        "title": "Additions",
+        "image": "/images/home/additions.jpg",
+        "href": "/services/additions/"
+      },
+      {
+        "title": "Basement",
+        "image": "/images/home/basement.jpg",
+        "href": "/services/basement-remodeling/"
+      },
+      {
+        "title": "Kitchen",
+        "image": "/images/home/kitchen.jpg",
+        "href": "/services/kitchen-remodeling/"
+      },
+      {
+        "title": "Bathroom",
+        "image": "/images/home/bathroom.jpg",
+        "href": "/services/bathroom-remodeling/"
+      },
+      {
+        "title": "Work in Progress",
+        "image": "/images/home/work-in-progress.jpeg",
+        "href": "/gallery/#wip"
+      }
+    ],
+    "buttonLabel": "Learn more"
+  },
+  "experience": {
+    "eyebrow": "Years of Experience",
+    "title": "Building Quality and Trust for Over Two Decades",
+    "badges": [
+      "Certified",
+      "Innovative work",
+      "Experienced"
+    ],
+    "text": "With decades of experience, we deliver customized solutions for residential and commercial remodeling, additions, and construction projects.",
+    "button": {
+      "label": "More about us",
+      "href": "/about-lace-construction/"
+    },
+    "features": [
+      {
+        "title": "Quality You Can Trust",
+        "text": "Over **two decades** of industry experience, licensed since 2017."
+      },
+      {
+        "title": "Quality Craftsmanship",
+        "text": "Skilled specialists, **working closely with architects and engineers** to bring your vision to life."
+      },
+      {
+        "title": "Scalable capacity",
+        "text": "Equipped with **additional machinery and personnel** for larger-scale projects."
+      }
+    ]
+  },
+  "ctaDream": {
+    "background": "/images/home/cta-bg.jpg",
+    "title": "Your dream home starts here! Let LACE Construction bring your vision to life.",
+    "button": {
+      "label": "Get a Free Remodeling Estimate",
+      "href": "/request-a-free-quote/"
+    }
+  },
+  "services": {
+    "eyebrow": "Our Services",
+    "title": "More services",
+    "residentialLabel": "Residential",
+    "commercialLabel": "Commercial",
+    "commercialIntroTitle": "We create your ideas in new spaces.",
+    "commercialIntroText": "We specialize in daycare, remodeling, new offices, and new spaces",
+    "buttonLabel": "Learn more",
+    "limit": 6,
+    "viewAllLabel": "View all services",
+    "viewAllHref": "/services/"
+  },
+  "ctaReady": {
+    "titleLines": [
+      "Ready to start your home project?",
+      "LACE Construction is here to help."
+    ],
+    "buttons": [
+      {
+        "label": "Contact Us Today",
+        "href": "tel:+13015416439",
+        "variant": "secondary"
+      },
+      {
+        "label": "Get a Free Remodeling Estimate",
+        "href": "/request-a-free-quote/",
+        "variant": "accent"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Project Gallery Examples",
+    "title": "Recent Construction Projects",
+    "searchPlaceholder": "search ..",
+    "filters": [
+      {
+        "label": "All",
+        "value": "all"
+      },
+      {
+        "label": "Residential",
+        "value": "residential"
+      },
+      {
+        "label": "Commercial",
+        "value": "commercial"
+      },
+      {
+        "label": "Additions",
+        "value": "additions"
+      }
+    ],
+    "button": {
+      "label": "See all the gallery",
+      "href": "/gallery/"
+    }
+  },
+  "estimate": {
+    "leftTitle": "Kitchen & Bath Remodeling, Home Additions, Decks, Porches & Interior Carpentry",
+    "eyebrow": "Tell Us About Your Project",
+    "title": "Get a Free Remodeling Estimate",
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "phone": "Phone",
+      "email": "Email",
+      "zip": "Zip Code",
+      "message": "Tell us about your project",
+      "heardAbout": "How did you hear about us"
+    },
+    "submitLabel": "Send",
+    "successMessage": "Thank you! Your request has been sent. We will contact you soon.",
+    "errorMessage": "Something went wrong. Please try again or call us."
+  },
+  "reviews": {
+    "background": "/images/home/reviews-bg.jpg",
+    "eyebrow": "Lace Construction Reviews",
+    "title": "What Our Clients Say – Trusted Construction & Remodeling Experts in Maryland, DC & Virginia",
+    "readMoreLabel": "Read more",
+    "thumbtackTitle": "Find us in Thumbtack",
+    "thumbtackEmbed": "https://iframely.net/Pn9eaH1?v=1&app=1",
+    "leaveReviewTitle": "Loved Our Work? Leave a Review",
+    "leaveReviewButton": {
+      "label": "Rate Your Experience",
+      "href": "/review-services/"
+    },
+    "readLessLabel": "Read less",
+    "hideLabel": "Hide"
+  }
+}

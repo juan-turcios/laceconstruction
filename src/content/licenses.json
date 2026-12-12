@@ -1,0 +1,101 @@
+{
+  "seo": {
+    "title": "Licenses & Insurance | LACE Construction",
+    "description": "LACE Construction LLC is a licensed and insured contractor in Maryland and Washington, D.C. View our licenses and certificates of liability insurance."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Licensed & Insured Contractors"
+  },
+  "intro": {
+    "eyebrow": "Licenses & Certifications",
+    "title": "Fully Licensed And Insured In Maryland & Washington, D.C.",
+    "text": "**LACE Construction LLC** has been licensed since 2017 and carries the licenses and insurance required to perform residential and commercial construction and remodeling in Maryland and Washington, D.C. Hiring a licensed and insured contractor protects your home, your investment and your peace of mind. Click any document below to see it in full size.",
+    "highlights": [
+      {
+        "title": "Maryland Home Improvement License",
+        "text": "Licensed by the Maryland Home Improvement Commission to perform home improvement and remodeling work."
+      },
+      {
+        "title": "Washington, D.C. Business License",
+        "text": "Licensed by the D.C. Business Licensing Division to operate as a contractor in the District."
+      },
+      {
+        "title": "Liability Insurance",
+        "text": "Certificates of liability insurance in Maryland and Washington, D.C. that cover every project we take on."
+      }
+    ]
+  },
+  "licenses": {
+    "eyebrow": "Licenses & Certifications",
+    "viewLabel": "View document",
+    "note": "**Virginia:** we are completing our licensing process — services coming soon.",
+    "groups": [
+      {
+        "eyebrow": "Maryland",
+        "title": "Licensed & Certified Construction Contractors in Maryland",
+        "items": [
+          {
+            "title": "Maryland LICENSE",
+            "image": "/images/about/md-license-2025.jpeg",
+            "alt": "Home Improvement Maryland License 2025"
+          },
+          {
+            "title": "Maryland LICENSE",
+            "image": "/images/about/md-license.jpg",
+            "alt": "Maryland License"
+          },
+          {
+            "title": "Certificate of Liability Insurance",
+            "image": "/images/about/md-insurance.jpg",
+            "alt": "Home Improvement Maryland License"
+          },
+          {
+            "title": "Construction Firm",
+            "image": "/images/about/md-construction-firm.jpeg",
+            "alt": "Construction firm Maryland license 2026"
+          }
+        ]
+      },
+      {
+        "eyebrow": "Washington, D.C.",
+        "title": "Licensed & Certified Construction Contractors in Washington, D.C.",
+        "items": [
+          {
+            "title": "Washington, D.C. LICENSE",
+            "image": "/images/about/dc-license.jpg",
+            "alt": "Lace Construction Business Licensing Division Washington, D.C. LICENSE"
+          },
+          {
+            "title": "Washington, D.C. LICENSE",
+            "image": "/images/about/dc-basic-license.jpg",
+            "alt": "Lace Construction basic business Washington, D.C. LICENSE."
+          },
+          {
+            "title": "Certificate of Liability Insurance",
+            "image": "/images/about/dc-insurance.jpeg",
+            "alt": "Lace Construction Certificate of liability Washington, D.C. insurance 2026"
+          }
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "background": "/images/home/cta-bg.jpg",
+    "eyebrow": "Work with a licensed team",
+    "title": "Ready To Start Your Project With A Licensed Contractor?",
+    "text": "Get a free estimate from a licensed and insured team with over 20 years of experience in construction and remodeling.",
+    "buttons": [
+      {
+        "label": "Call Now",
+        "href": "tel:+13015416439",
+        "variant": "secondary"
+      },
+      {
+        "label": "Request a free estimate now!",
+        "href": "/request-a-free-quote/",
+        "variant": "accent"
+      }
+    ]
+  }
+}

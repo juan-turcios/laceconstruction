@@ -1,0 +1,25 @@
+{
+  "seo": {
+    "title": "Privacy Policy | LACE Construction",
+    "description": "Privacy Policy of LACE Construction LLC: what personal information we collect through our website and forms, how we use it, and how to contact us."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Privacy Policy"
+  },
+  "content": {
+    "eyebrow": "Your Privacy Matters",
+    "title": "Privacy Policy",
+    "paragraphs": [
+      "At Lace Construction LLC, we respect your privacy and are committed to protecting your personal information.",
+      "When you submit your information through our website or advertising forms, we may collect details such as your name, phone number, and email address solely to contact you regarding your inquiry, provide estimates, and deliver our services.",
+      "We do not sell, rent, or share your personal information with third parties, except as required by law or to operate our services.",
+      "Our website may use cookies or tracking technologies to improve user experience and measure advertising performance.",
+      "By using our website and submitting your information, you consent to this Privacy Policy."
+    ],
+    "contactIntro": "If you have any questions, please contact us at:",
+    "company": "Lace Construction LLC",
+    "emailLabel": "Email",
+    "email": "contact@laceconstructionllc.com"
+  }
+}

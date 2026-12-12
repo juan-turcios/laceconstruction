@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "title": "Free Remodeling Estimate | LACE Construction",
+    "description": "Request a free estimate for your remodeling or construction project in Maryland or Washington, D.C. Tell us about your project and we will contact you."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Request a Free Quote"
+  },
+  "form": {
+    "eyebrow": "Tell Us About Your Project",
+    "title": "Request A Free Estimate",
+    "text": "Fill out the form and our team will contact you to schedule a free consultation.",
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "phone": "Phone",
+      "email": "Email",
+      "zip": "Zip Code",
+      "service": "Service you need",
+      "message": "Tell us about your project",
+      "heardAbout": "How did you hear about us"
+    },
+    "serviceOther": "Other / Not sure yet",
+    "requiredNote": "Fields marked with * are required.",
+    "submitLabel": "Send",
+    "sendingLabel": "Sending...",
+    "successTitle": "Thank you!",
+    "successMessage": "Your request has been sent. We will contact you soon to schedule your free consultation.",
+    "errorMessage": "Something went wrong. Please try again or call us."
+  },
+  "info": {
+    "eyebrow": "Why LACE Construction",
+    "title": "Free Estimates From A Licensed Team",
+    "points": [
+      "Over 20 years of experience",
+      "Licensed & insured in Maryland and Washington, D.C.",
+      "Residential and commercial projects",
+      "Clear communication from start to finish"
+    ],
+    "callTitle": "Prefer to talk?",
+    "callText": "Call us and tell us about your project.",
+    "phoneDisplay": "+1 (301) 541-6439",
+    "phoneTel": "+13015416439",
+    "emailTitle": "Or write to us",
+    "email": "lace.8028@gmail.com"
+  }
+}

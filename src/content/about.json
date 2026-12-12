@@ -1,0 +1,75 @@
+{
+  "seo": {
+    "title": "About Us: 20+ Years Building in Maryland | LACE Construction",
+    "description": "Meet LACE Construction LLC: a licensed and insured Maryland contractor with 20+ years of residential and commercial remodeling and construction experience."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Building Quality And Trust For Over Two Decades"
+  },
+  "intro": {
+    "eyebrow": "Years of Experience",
+    "title": "Building Quality Construction & Remodeling Services for Over Two Decades",
+    "badges": [
+      "Licensed & Certified Contractors",
+      "Innovative Construction Solutions",
+      "Experienced Residential & Commercial Team"
+    ],
+    "text": "**LACE Construction LLC**, led by Luis Alberto Elvir, is a professional construction and remodeling company with over **20 years of experience**, providing residential and commercial construction services across Maryland, Washington DC, and surrounding areas. We deliver customized remodeling, home additions, and construction solutions, focused on high-quality workmanship, transparency, and clear communication throughout every project. Our services include design, planning, and full project execution, with a strong commitment to on-time delivery, budget control, and consistent, professional results.",
+    "whyTitleLines": [
+      "Why Choose",
+      "LACE Construction LLC?"
+    ],
+    "features": [
+      {
+        "title": "Proven Experience",
+        "text": "Over 20 years of hands-on industry experience, fully licensed since 2017, delivering reliable construction and remodeling services for residential and commercial projects."
+      },
+      {
+        "title": "Experienced Team",
+        "text": "A skilled and dedicated team of construction professionals prepared to manage residential renovations, commercial builds, and remodeling projects with efficiency and precision."
+      },
+      {
+        "title": "Scalable capacity",
+        "text": "Equipped with the personnel, tools, and machinery required to handle small to large-scale construction projects, ensuring consistent quality and on-time completion."
+      }
+    ]
+  },
+  "team": {
+    "background": "/images/home/cta-bg.jpg",
+    "eyebrow": "Our team at work",
+    "title": "Construction and Remodeling Services in Maryland, Washington DC & Virginia",
+    "text": "LACE Construction delivers tailored construction and remodeling services designed around your project goals. Our team works closely with architects and engineers to ensure efficient execution, seamless coordination, and consistent quality at every stage of the construction process.",
+    "buttons": [
+      {
+        "label": "Call Now",
+        "href": "tel:+13015416439",
+        "variant": "secondary"
+      },
+      {
+        "label": "Request a free estimate now!",
+        "href": "/request-a-free-quote/",
+        "variant": "accent"
+      }
+    ]
+  },
+  "virginia": {
+    "image": "/images/about/logo-phone.png",
+    "eyebrow": "LACE CONSTRUCTIONS LLC.",
+    "title": "Construction and Remodeling Services in Virginia (Coming Soon)",
+    "paragraphs": [
+      "LACE Construction LLC is expanding its construction and remodeling services to Virginia. With over 20 years of experience, we provide residential and commercial construction, home remodeling, and new home building services.",
+      "We are currently completing our licensing process to operate in Virginia, ensuring full compliance with local regulations. Soon, we will offer high-quality construction solutions with reliable timelines, professional workmanship, and transparent communication."
+    ]
+  },
+  "reviews": {
+    "background": "/images/home/reviews-bg.jpg",
+    "eyebrow": "Lace Construction Reviews",
+    "title": "Real Client Reviews – Construction & Remodeling in Maryland, DC & Virginia",
+    "readMoreLabel": "Read more",
+    "thumbtackTitle": "Find us in Thumbtack",
+    "thumbtackEmbed": "https://iframely.net/Pn9eaH1?v=1&app=1",
+    "readLessLabel": "Read less",
+    "hideLabel": "Hide"
+  }
+}

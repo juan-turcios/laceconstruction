@@ -1,0 +1,1465 @@
+[
+  {
+    "category": "remodeling",
+    "title": "Additions",
+    "slug": "additions",
+    "image": "/images/home/additions.jpg",
+    "summary": "Home additions, new levels and commercial building expansions that blend with your existing structure.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "home-additions",
+      "commercial-additions-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Home Additions in Maryland & D.C. | LACE Construction",
+        "description": "Licensed contractor for home additions, new levels, room extensions and commercial building additions in Maryland and Washington, D.C. Free estimates."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/home-addition/01.jpg",
+        "title": "Home & Commercial Additions"
+      },
+      "intro": {
+        "eyebrow": "Remodeling & Additions",
+        "title": "More Space, Built To Match Your Property",
+        "paragraphs": [
+          "At **LACE Construction LLC**, we provide professional addition services designed to expand living and working space and improve how your property functions. Our process focuses on detailed planning, efficient coordination, and high-quality workmanship tailored to your project needs.",
+          "Every addition is designed to integrate seamlessly with the existing structure. We work alongside architects and engineers, coordinate permits, and keep you informed with clear communication and reliable timelines."
+        ],
+        "image": "/images/services/extra/full-home-1.jpg",
+        "points": [
+          "Design coordination with architects & engineers",
+          "Permits and inspections handled",
+          "Seamless match with your existing structure",
+          "Licensed & insured in Maryland and D.C."
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Additions For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Home Additions",
+            "text": "Home additions allow homeowners to expand living areas and adapt the house to changing household needs, without the cost and stress of moving.",
+            "list": [
+              "New bedrooms and living rooms",
+              "Bathroom and bedroom suites",
+              "Second stories and new levels",
+              "Kitchen and dining extensions",
+              "Sunrooms and family rooms"
+            ],
+            "image": "/images/services/extra/full-home-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Building Additions",
+            "text": "Expand your commercial space with professionally planned and executed building additions that support your business growth and improve efficiency and long-term usability.",
+            "list": [
+              "Office and retail expansions",
+              "Additional rooms and service areas",
+              "Integration with existing structure and systems",
+              "Code-compliant planning and execution"
+            ],
+            "image": "/images/services/commercial/additions.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Recent Addition Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/home-addition/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/home-addition/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/home-addition/04.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/home-addition/05.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/addition-of-a-bathroom-and-bedroom/01.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/addition-of-a-bathroom-and-bedroom/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/addition-of-a-bathroom-and-bedroom/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/addition-of-a-bathroom-and-bedroom/04.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "remodeling",
+    "title": "Basement Remodeling",
+    "slug": "basement-remodeling",
+    "image": "/images/home/basement.jpg",
+    "summary": "Turn your basement into family rooms, apartments, offices, gyms or entertainment spaces.",
+    "audiences": [
+      "residential"
+    ],
+    "legacySlugs": [
+      "home-additions-2"
+    ],
+    "content": {
+      "seo": {
+        "title": "Basement Remodeling & Finishing in MD & D.C. | LACE Construction",
+        "description": "Basement finishing and remodeling: family rooms, bedrooms, basement apartments, home theaters, gyms, bars and offices. Licensed contractor in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/basement-remodeling/01.jpg",
+        "title": "Basement Remodeling"
+      },
+      "intro": {
+        "eyebrow": "Remodeling & Additions",
+        "title": "Increase Your Home’s Value With A Finished Basement",
+        "paragraphs": [
+          "A basement renovation transforms an existing basement into functional, livable space designed to increase comfort and property value.",
+          "These projects can include additional living areas, home offices, entertainment spaces, or storage solutions, while improving overall home functionality and long-term usability. We take care of framing, electrical, plumbing, drywall, flooring and finishes with one team."
+        ],
+        "image": "/images/services/extra/basement-1.jpg",
+        "points": [
+          "Framing, electrical & plumbing in-house",
+          "Permit-ready plans",
+          "Moisture-conscious materials",
+          "Clean, on-time delivery"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "Basement renovation options",
+        "title": "What Your Basement Can Become",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Living & Entertainment Spaces",
+            "text": "Create extra room for the whole family, with comfortable finishes and layouts planned around how you live.",
+            "list": [
+              "Family rooms or bedrooms",
+              "Home theater spaces",
+              "Playrooms",
+              "Home gym areas",
+              "Basement bar areas"
+            ],
+            "image": "/images/services/extra/basement-2.jpg"
+          },
+          {
+            "tag": "Residential",
+            "title": "Apartments, Kitchens & Work Areas",
+            "text": "Add independent living space or practical areas that make the rest of the house work better.",
+            "list": [
+              "Basement apartments",
+              "Basement kitchen areas",
+              "Laundry areas",
+              "Office spaces"
+            ],
+            "image": "/images/gallery/projects/basement-remodeling/05.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Recent Basement Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/basement-remodeling/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/04.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/06.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/07.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/08.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/09.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/basement-remodeling/10.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "remodeling",
+    "title": "Kitchen Remodeling",
+    "slug": "kitchen-remodeling",
+    "image": "/images/home/kitchen.jpg",
+    "summary": "Kitchen remodels and additions for homes, plus complete commercial kitchens for restaurants and catering.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "home-additions-2-2",
+      "commercial-full-kitchen"
+    ],
+    "content": {
+      "seo": {
+        "title": "Kitchen Remodeling in Maryland & D.C. | LACE Construction",
+        "description": "Kitchen remodeling and kitchen additions for homes, and complete commercial kitchens for restaurants, hotels and catering. Licensed in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/kitchen-remodeling/01.jpg",
+        "title": "Kitchen Remodeling"
+      },
+      "intro": {
+        "eyebrow": "Remodeling & Additions",
+        "title": "Kitchens Designed Around How You Use Them",
+        "paragraphs": [
+          "A kitchen project improves functionality, layout, and daily usability. It may include additional square footage, upgraded work areas, improved circulation, added storage, dining space, or modern appliance integration.",
+          "Whether it is a family kitchen or a restaurant line, we plan every detail with you and manage cabinets, countertops, plumbing, electrical and finishes with one coordinated team."
+        ],
+        "image": "/images/services/extra/kitchen-1.jpg",
+        "points": [
+          "Layout and space planning",
+          "Cabinets, quartz & granite countertops",
+          "Plumbing and electrical by our team",
+          "Code-compliant commercial installations"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Kitchens For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Kitchen Remodeling & Additions",
+            "text": "We expand or reconfigure your kitchen while keeping it consistent with the home’s existing structure and architectural style, improving efficiency, comfort and storage.",
+            "list": [
+              "Full kitchen remodels",
+              "Kitchen additions and extensions",
+              "Custom cabinets and islands",
+              "Quartz and granite countertops",
+              "Tile backsplashes and flooring"
+            ],
+            "image": "/images/services/extra/kitchen-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Kitchens",
+            "text": "Build a functional, high-performance commercial kitchen designed to support efficiency and daily operations, from space planning and layouts to professional installations.",
+            "list": [
+              "Restaurant kitchens",
+              "Hotel kitchens",
+              "Catering kitchens",
+              "Cloud kitchens"
+            ],
+            "image": "/images/services/commercial/full-kitchen.webp"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Recent Kitchen Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/04.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/05.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/06.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/07.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/08.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/kitchen-remodeling/09.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "remodeling",
+    "title": "Bathroom Remodeling",
+    "slug": "bathroom-remodeling",
+    "image": "/images/home/bathroom.jpg",
+    "summary": "Bathroom remodels and additions for homes, and durable, efficient restrooms for businesses.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "bathroom-addition-lace-construction",
+      "commercial-full-bathroom-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Bathroom Remodeling in Maryland & D.C. | LACE Construction",
+        "description": "Bathroom remodeling, bathroom additions and commercial restroom renovations. Tile, fixtures, plumbing and finishes by a licensed contractor in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/gallery/luxury-bathrooms/01.jpg",
+        "title": "Bathroom Remodeling"
+      },
+      "intro": {
+        "eyebrow": "Remodeling & Additions",
+        "title": "Bathrooms Built For Comfort And Durability",
+        "paragraphs": [
+          "A bathroom project expands or creates bathroom space to improve functionality and accessibility. It may include new fixtures, reconfigured layouts, or an additional bathroom to support household or business needs.",
+          "We plan each bathroom around existing plumbing and the overall layout, with a focus on space efficiency, material selection and long-term usability for practical, well-integrated results."
+        ],
+        "image": "/images/services/extra/bathroom-1.jpg",
+        "points": [
+          "Tile, showers and tubs",
+          "Vanities with quartz or granite tops",
+          "Plumbing and lighting upgrades",
+          "Accessible layouts"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Bathrooms For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Bathroom Remodeling & Additions",
+            "text": "From a refreshed guest bath to a brand-new primary suite, we design bathrooms that fit your home and the way you use them every day.",
+            "list": [
+              "Full bathroom remodels",
+              "New bathroom additions",
+              "Walk-in showers and tub replacements",
+              "Ceramic and porcelain tile",
+              "Vanities, fixtures and lighting"
+            ],
+            "image": "/images/services/extra/bathroom-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Restrooms",
+            "text": "Upgrade your commercial bathrooms with renovation services focused on durability, functionality and clean design, with careful attention to materials, layout and long-term performance.",
+            "list": [
+              "Office and retail restrooms",
+              "Daycare and school bathrooms",
+              "Durable, easy-to-clean finishes",
+              "Efficient fixtures and layouts"
+            ],
+            "image": "/images/services/extra/commercial-bathroom-2.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Recent Bathroom Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/luxury-bathrooms/02.jpg"
+          },
+          {
+            "image": "/images/gallery/luxury-bathrooms/03.jpg"
+          },
+          {
+            "image": "/images/gallery/luxury-bathrooms/04.jpg"
+          },
+          {
+            "image": "/images/gallery/luxury-bathrooms/05.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/bathroom-remodeling/01.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/bathroom-remodeling/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/bathroom-remodeling/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/bathroom-remodeling/04.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "remodeling",
+    "title": "Commercial Build-Outs",
+    "slug": "commercial-build-outs",
+    "image": "/images/services/commercial/new-offices.jpg",
+    "summary": "New offices, office remodeling, new commercial spaces and daycare centers built for how your business works.",
+    "audiences": [
+      "commercial"
+    ],
+    "legacySlugs": [
+      "commercial-daycare-service",
+      "commercial-new-offices-and-remodeling",
+      "commercial-new-spaces-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Commercial Build-Outs & Offices in MD & D.C. | LACE Construction",
+        "description": "New offices, office remodeling, new commercial spaces and daycare build-outs. Licensed and insured commercial contractor in Maryland and Washington, D.C."
+      },
+      "hero": {
+        "background": "/images/services/commercial/new-spaces.webp",
+        "title": "Commercial Build-Outs"
+      },
+      "intro": {
+        "eyebrow": "We create your ideas in new spaces",
+        "title": "Commercial Spaces That Work For Your Business",
+        "paragraphs": [
+          "Trust the experts at **LACE Construction** for reliable commercial construction and remodeling. Our fully insured services come at competitive rates and include a one-year workmanship warranty.",
+          "We specialize in daycares, office remodeling, new offices and new commercial spaces. From metal framing and drop ceilings to electrical, plumbing and finishes, one team manages your project from concept to completion."
+        ],
+        "image": "/images/services/extra/ceiling-2.jpg",
+        "points": [
+          "Fully insured",
+          "One-year workmanship warranty",
+          "Competitive rates",
+          "Free consultation"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "Building renovation",
+        "title": "Commercial Projects We Deliver",
+        "blocks": [
+          {
+            "tag": "Commercial",
+            "title": "New Offices & Office Remodeling",
+            "text": "Modern, functional and efficient office environments designed to support productivity, workflow and long-term business needs.",
+            "list": [
+              "Open offices and private rooms",
+              "Conference rooms and reception areas",
+              "Metal framing and drop ceilings",
+              "Electrical, data-ready layouts and lighting"
+            ],
+            "image": "/images/services/commercial/new-offices.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "New Commercial Spaces",
+            "text": "Expand your business with professionally built commercial spaces focused on functionality, modern design and efficient use of space, tailored to your operational goals.",
+            "list": [
+              "Retail and storefront build-outs",
+              "Tenant improvements",
+              "Restrooms and break rooms",
+              "Flooring, paint and finishes"
+            ],
+            "image": "/images/services/commercial/new-spaces.webp"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Daycare Centers",
+            "text": "Create a safe, welcoming and functional environment with child-friendly carpentry and finishes that support safety, organization and everyday use.",
+            "list": [
+              "Classrooms and play areas",
+              "Child-friendly built-ins and storage",
+              "Durable, easy-to-clean surfaces",
+              "Daycare restrooms"
+            ],
+            "image": "/images/services/commercial/daycare.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Commercial Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/commercial-daycare/01.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/commercial-daycare/02.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "systems",
+    "title": "Framing & Structural",
+    "slug": "framing-structural",
+    "image": "/images/services/residential/framing-structural.jpg",
+    "summary": "Wood framing for homes and metal framing for commercial spaces, built for strength and code compliance.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "framing-structural-lace-construction",
+      "commercial-metal-framing"
+    ],
+    "content": {
+      "seo": {
+        "title": "Framing & Structural Work in MD & D.C. | LACE Construction",
+        "description": "Residential wood framing, structural work and commercial metal framing. Code-compliant framing by a licensed contractor in Maryland and Washington, D.C."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/framing-basement/01.jpg",
+        "title": "Framing & Structural"
+      },
+      "intro": {
+        "eyebrow": "Structure & Systems",
+        "title": "A Strong Structure Is Where Quality Starts",
+        "paragraphs": [
+          "At **LACE Construction LLC**, we deliver high-quality framing and structural solutions designed for strength, precision and long-term stability.",
+          "Our team follows all local building codes and best practices, and coordinates with architects and engineers so every wall, beam and opening is built right the first time."
+        ],
+        "image": "/images/services/extra/framing-2.jpg",
+        "points": [
+          "Follows local building codes",
+          "Coordination with engineers",
+          "Wood and metal framing",
+          "Ready for inspection"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Framing For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Residential Framing & Structural",
+            "text": "Precise wood framing for additions, basements and remodels, with structural work that keeps your home safe and stable for decades.",
+            "list": [
+              "Additions and new levels",
+              "Basement framing",
+              "Load-bearing wall changes",
+              "Beams, headers and openings"
+            ],
+            "image": "/images/services/residential/framing-structural.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Metal Framing",
+            "text": "Durable, efficient and code-compliant metal framing designed to meet structural requirements across a wide range of commercial applications.",
+            "list": [
+              "Steel stud partitions",
+              "Office and tenant build-outs",
+              "Soffits and bulkheads",
+              "Framing for drop ceilings"
+            ],
+            "image": "/images/services/commercial/metal-framing.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Framing Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/framing-basement/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/framing-basement/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/framing-basement/04.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "systems",
+    "title": "Electrical",
+    "slug": "electrical",
+    "image": "/images/services/residential/electricity.jpg",
+    "summary": "Safe, code-compliant electrical installations, upgrades and repairs for homes and commercial spaces.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-electricity-lace-construction",
+      "commercial-electricity-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Electrical Contractor in Maryland & D.C. | LACE Construction",
+        "description": "Electrical installations, upgrades and repairs for homes and businesses. Safe, code-compliant electrical work across Maryland and Washington, D.C."
+      },
+      "hero": {
+        "background": "/images/services/extra/electricity-2.jpg",
+        "title": "Electrical Services"
+      },
+      "intro": {
+        "eyebrow": "Structure & Systems",
+        "title": "Safe, Reliable Power For Every Project",
+        "paragraphs": [
+          "We provide professional electrical services across Washington, D.C., Maryland, and surrounding areas. Our team delivers safe, code-compliant electrical installations, upgrades and repairs.",
+          "From new construction wiring to electrical renovations, we ensure reliability, efficiency and quality workmanship at every stage of the project."
+        ],
+        "image": "/images/services/residential/electricity.jpg",
+        "points": [
+          "Code-compliant installations",
+          "Panel and system upgrades",
+          "New construction wiring",
+          "Energy-efficient lighting"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we do",
+        "title": "Electrical For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Residential Electrical",
+            "text": "Power your home with electrical work designed for safety, efficiency and long-term reliability, from installations and upgrades to repairs.",
+            "list": [
+              "Wiring for additions and remodels",
+              "Panel upgrades",
+              "Lighting and fixtures",
+              "Outlets, switches and circuits"
+            ],
+            "image": "/images/services/extra/electricity-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Electrical",
+            "text": "Customized electrical solutions that meet operational needs, improve energy efficiency and keep your commercial space running smoothly.",
+            "list": [
+              "Office and retail build-outs",
+              "Commercial lighting",
+              "Dedicated circuits for equipment",
+              "Electrical renovations"
+            ],
+            "image": "/images/services/commercial/electricity.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Electrical Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "systems",
+    "title": "Plumbing",
+    "slug": "plumbing",
+    "image": "/images/services/residential/plumbing.jpg",
+    "summary": "Dependable plumbing installations and repairs for homes and commercial properties.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-plumbing-lace-construction",
+      "commercial-plumbing"
+    ],
+    "content": {
+      "seo": {
+        "title": "Plumbing Services in Maryland & D.C. | LACE Construction",
+        "description": "Plumbing installations and repairs for kitchens, bathrooms, additions and commercial properties. Durable, code-compliant plumbing in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/services/extra/plumbing-2.jpg",
+        "title": "Plumbing Services"
+      },
+      "intro": {
+        "eyebrow": "Structure & Systems",
+        "title": "Plumbing Done Right The First Time",
+        "paragraphs": [
+          "We offer dependable plumbing solutions, including expert installations and efficient repairs, done right the first time to keep your home or business running smoothly.",
+          "Because we also handle remodeling, our plumbing is planned together with your kitchen, bathroom or addition, avoiding delays between trades."
+        ],
+        "image": "/images/services/residential/plumbing.jpg",
+        "points": [
+          "Installations and repairs",
+          "Kitchen and bathroom plumbing",
+          "Code-compliant systems",
+          "Coordinated with your remodel"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we do",
+        "title": "Plumbing For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Residential Plumbing",
+            "text": "Reliable plumbing for remodels, additions and everyday needs, installed with care and clean finishes.",
+            "list": [
+              "Kitchen and bathroom plumbing",
+              "Fixture installation",
+              "Water lines and drains",
+              "Plumbing for additions and basements"
+            ],
+            "image": "/images/services/extra/plumbing-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Plumbing",
+            "text": "Durable, code-compliant plumbing solutions tailored to the specific needs of commercial properties, designed for efficiency and long-term performance.",
+            "list": [
+              "Commercial restrooms",
+              "Commercial kitchens",
+              "Installations and repairs",
+              "Tenant build-outs"
+            ],
+            "image": "/images/services/commercial/plumbing.webp"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Plumbing Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "interior",
+    "title": "Carpentry & Millwork",
+    "slug": "carpentry",
+    "image": "/images/services/residential/fine-interior-carpentry.jpg",
+    "summary": "Fine interior carpentry, custom built-ins, cabinets, stairs and commercial woodwork.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "fine-interior-carpentry-lace-construction",
+      "commercial-carpentry-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Interior Carpentry & Millwork in MD & D.C. | LACE Construction",
+        "description": "High-end finish carpentry, custom millwork, cabinets, built-ins, stairs and commercial carpentry. Licensed contractor in Maryland and Washington, D.C."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/fine-interior-carpentry/01.jpg",
+        "title": "Carpentry & Millwork"
+      },
+      "intro": {
+        "eyebrow": "Interior Finishes",
+        "title": "High-End Finish Carpentry, Crafted In Detail",
+        "paragraphs": [
+          "We specialize in high-end finish carpentry, delivering bespoke millwork, precision cabinet installation, expertly fitted doors and windows, custom built-in furniture, and refined stair design solutions.",
+          "Our experienced craftsmen focus on detail, quality and functionality to create elegant interiors that elevate comfort, style and long-term value."
+        ],
+        "image": "/images/services/extra/carpentry-2.jpg",
+        "points": [
+          "Custom millwork and trim",
+          "Cabinet installation",
+          "Built-in furniture",
+          "Stairs and railings"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Carpentry For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Fine Interior Carpentry",
+            "text": "Bespoke woodwork that gives every room a finished, custom look.",
+            "list": [
+              "Crown molding, baseboards and trim",
+              "Custom built-ins and shelving",
+              "Cabinet installation",
+              "Interior doors",
+              "Stair design and railings"
+            ],
+            "image": "/images/services/residential/fine-interior-carpentry.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Carpentry",
+            "text": "From custom woodwork to structural carpentry, functional and well-crafted solutions designed to support daily operations.",
+            "list": [
+              "Reception desks and counters",
+              "Storage and shelving",
+              "Child-friendly daycare woodwork",
+              "Doors, frames and trim"
+            ],
+            "image": "/images/services/commercial/carpentry.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Carpentry Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/fine-interior-carpentry/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/fine-interior-carpentry/03.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "interior",
+    "title": "Drywall, Plaster & Ceilings",
+    "slug": "drywall-plaster-ceilings",
+    "image": "/images/services/residential/drywall.webp",
+    "summary": "Drywall installation and finishing, plaster repairs and textures, and commercial drop ceilings.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-drywall-lace-construction",
+      "commercial-drywall-lace-construction",
+      "residential-plaster-lace-construction",
+      "commercial-plaster-lace-construction",
+      "commercial-drop-ceiling-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Drywall, Plaster & Ceilings in MD & D.C. | LACE Construction",
+        "description": "Drywall installation and finishing, plaster repairs and custom textures, and commercial drop ceilings for homes and businesses in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/services/extra/drywall-3.jpg",
+        "title": "Drywall, Plaster & Ceilings"
+      },
+      "intro": {
+        "eyebrow": "Interior Finishes",
+        "title": "Clean, Seamless Walls And Ceilings",
+        "paragraphs": [
+          "We provide high-quality drywall installation and finishing, plaster work with smooth finishes and custom textures, and drop ceiling installations for commercial interiors.",
+          "The result is clean, durable walls and ceilings, ready for paint and built to last in homes and commercial properties alike."
+        ],
+        "image": "/images/services/extra/drywall-2.webp",
+        "points": [
+          "Installation and finishing",
+          "Repairs and patching",
+          "Custom plaster textures",
+          "Acoustic drop ceilings"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we do",
+        "title": "Wall And Ceiling Services",
+        "blocks": [
+          {
+            "tag": "Residential & Commercial",
+            "title": "Drywall",
+            "text": "Precise installation and smooth finishing for clean, professional walls and ceilings in new construction, remodels and repairs.",
+            "list": [
+              "New drywall installation",
+              "Taping, mudding and sanding",
+              "Patching and repairs",
+              "Moisture-resistant board for wet areas"
+            ],
+            "image": "/images/services/residential/drywall.webp"
+          },
+          {
+            "tag": "Residential & Commercial",
+            "title": "Plaster",
+            "text": "High-quality plastering with smooth finishes and custom textures that bring style, strength and character to any space.",
+            "list": [
+              "Plaster repairs",
+              "Smooth and textured finishes",
+              "Durable protective coatings",
+              "Restoration of older walls"
+            ],
+            "image": "/images/services/extra/plaster-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Drop Ceilings",
+            "text": "Drop ceiling installations that improve acoustics, allow easy access to utilities and support a polished, professional workspace.",
+            "list": [
+              "Acoustic ceiling tiles",
+              "Suspended grid systems",
+              "Integrated lighting",
+              "Easy access to utilities"
+            ],
+            "image": "/images/services/commercial/drop-ceiling.webp"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Drywall & Ceiling Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "interior",
+    "title": "Painting",
+    "slug": "painting",
+    "image": "/images/services/residential/painting.jpeg",
+    "summary": "Interior and exterior painting with clean, long-lasting finishes for homes and businesses.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-painting-lace-construction",
+      "commercial-paint-lace-construction"
+    ],
+    "content": {
+      "seo": {
+        "title": "Interior & Exterior Painting in MD & D.C. | LACE Construction",
+        "description": "Interior and exterior painting for homes and businesses. Careful preparation, clean finishes and long-lasting results in Maryland and Washington, D.C."
+      },
+      "hero": {
+        "background": "/images/services/residential/painting.jpeg",
+        "title": "Painting Services"
+      },
+      "intro": {
+        "eyebrow": "Interior Finishes",
+        "title": "Flawless Finishes That Last",
+        "paragraphs": [
+          "**LACE Construction LLC** provides professional painting services that deliver clean, flawless finishes and long-lasting results.",
+          "From color selection to final application, we focus on preparation, precision and durability to enhance every room of your home or business."
+        ],
+        "image": "/images/services/commercial/paint.webp",
+        "points": [
+          "Surface preparation and repairs",
+          "Interior and exterior",
+          "Clean, protected work areas",
+          "Durable, quality paints"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we do",
+        "title": "Painting For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Residential Painting",
+            "text": "Refresh your home with careful, detail-oriented painting for every room.",
+            "list": [
+              "Walls and ceilings",
+              "Trim, doors and cabinets",
+              "Exterior painting",
+              "Color selection support"
+            ],
+            "image": "/images/services/residential/painting.jpeg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Painting",
+            "text": "Interior and exterior painting that enhances appearance, protects surfaces and supports a polished business environment.",
+            "list": [
+              "Offices and retail",
+              "Daycares and common areas",
+              "Consistent, durable finishes",
+              "Scheduling around your operations"
+            ],
+            "image": "/images/services/commercial/paint.webp"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Painting Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "interior",
+    "title": "Flooring",
+    "slug": "flooring",
+    "image": "/images/services/residential/flooring.jpg",
+    "summary": "Hardwood, laminate, vinyl and tile for homes, plus waterproof laminate and carpet for commercial spaces.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-flooring-installation",
+      "commercial-waterproof-laminate-flooring-or-carpet"
+    ],
+    "content": {
+      "seo": {
+        "title": "Flooring Installation in Maryland & D.C. | LACE Construction",
+        "description": "Hardwood, laminate, vinyl and tile flooring for homes, and waterproof laminate and carpet for high-traffic commercial spaces in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/services/extra/flooring-2.jpg",
+        "title": "Flooring Installation"
+      },
+      "intro": {
+        "eyebrow": "Interior Finishes",
+        "title": "Floors Installed With Precision And Care",
+        "paragraphs": [
+          "**LACE Construction LLC** delivers professional flooring installation with precision and care, from hardwood to tile.",
+          "We focus on proper subfloor preparation, quality craftsmanship and clean finishes that enhance comfort, style and long-term performance."
+        ],
+        "image": "/images/services/extra/flooring-3.jpg",
+        "points": [
+          "Subfloor preparation",
+          "Hardwood, laminate & vinyl",
+          "Waterproof options",
+          "Clean transitions and trim"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we install",
+        "title": "Flooring For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Residential Flooring",
+            "text": "Beautiful, durable floors chosen for the way each room is used.",
+            "list": [
+              "Hardwood floors",
+              "Laminate and luxury vinyl",
+              "Tile floors",
+              "Basement-friendly flooring"
+            ],
+            "image": "/images/services/residential/flooring.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Waterproof Laminate & Carpet",
+            "text": "Long-lasting flooring designed for high-traffic environments, combining performance, comfort and a clean, professional look.",
+            "list": [
+              "Waterproof laminate",
+              "Commercial carpet",
+              "High-traffic areas",
+              "Offices, retail and daycares"
+            ],
+            "image": "/images/services/commercial/waterproof-flooring.webp"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Flooring Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "interior",
+    "title": "Tile & Countertops",
+    "slug": "tile-countertops",
+    "image": "/images/services/residential/quartz-granite.jpg",
+    "summary": "Ceramic and porcelain tile for floors and walls, plus quartz and granite countertops.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-ceramics-lace-construction",
+      "commercial-ceramics-lace-construction",
+      "residential-quartz-and-granite",
+      "commercial-quartz-and-granite"
+    ],
+    "content": {
+      "seo": {
+        "title": "Tile & Countertops in Maryland & D.C. | LACE Construction",
+        "description": "Ceramic and porcelain tile installation for floors and walls, and quartz and granite countertops for homes and businesses in Maryland and D.C. Free estimates."
+      },
+      "hero": {
+        "background": "/images/services/residential/quartz-granite.jpg",
+        "title": "Tile & Countertops"
+      },
+      "intro": {
+        "eyebrow": "Interior Finishes",
+        "title": "Durable Surfaces With Refined Style",
+        "paragraphs": [
+          "We provide expert ceramic tile installation for floors and walls, and professional quartz and granite installation for countertops and custom surfaces.",
+          "Clean lines, precise cuts and quality materials deliver durability, elegance and long-lasting performance in kitchens, bathrooms and commercial spaces."
+        ],
+        "image": "/images/services/residential/ceramics.jpg",
+        "points": [
+          "Floors, walls and backsplashes",
+          "Showers and wet areas",
+          "Quartz and granite countertops",
+          "Precise, clean finishes"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we install",
+        "title": "Tile And Stone Surfaces",
+        "blocks": [
+          {
+            "tag": "Residential & Commercial",
+            "title": "Ceramic & Porcelain Tile",
+            "text": "Functional and visually appealing tile for floors and walls that stands up to daily use.",
+            "list": [
+              "Floor tile",
+              "Wall tile and backsplashes",
+              "Shower surrounds",
+              "Commercial restrooms and kitchens"
+            ],
+            "image": "/images/services/commercial/ceramics.jpg"
+          },
+          {
+            "tag": "Residential & Commercial",
+            "title": "Quartz & Granite Countertops",
+            "text": "Precision craftsmanship and refined finishes, from kitchen countertops to custom surfaces that add long-term value.",
+            "list": [
+              "Kitchen countertops and islands",
+              "Bathroom vanities",
+              "Commercial counters",
+              "Custom surfaces"
+            ],
+            "image": "/images/services/commercial/quartz-granite.jpeg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Tile & Countertop Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "interior",
+    "title": "Windows & Doors",
+    "slug": "windows-doors",
+    "image": "/images/services/residential/windows-doors.webp",
+    "summary": "Energy-efficient window and door installation for homes and commercial properties.",
+    "audiences": [
+      "residential",
+      "commercial"
+    ],
+    "legacySlugs": [
+      "residential-windows-and-doors",
+      "commercial-windows-and-doors"
+    ],
+    "content": {
+      "seo": {
+        "title": "Window & Door Installation in MD & D.C. | LACE Construction",
+        "description": "Window and door installation for homes and businesses: energy efficiency, security and style with quality materials, in Maryland and Washington, D.C."
+      },
+      "hero": {
+        "background": "/images/services/extra/windows-2.jpg",
+        "title": "Windows & Doors"
+      },
+      "intro": {
+        "eyebrow": "Interior Finishes",
+        "title": "Style, Security And Energy Efficiency",
+        "paragraphs": [
+          "**LACE Construction LLC** provides expert window and door installation designed to enhance both style and energy efficiency.",
+          "From precise installations to custom solutions, we deliver durable, high-quality results that improve comfort, security and the look of your property."
+        ],
+        "image": "/images/services/residential/windows-doors.webp",
+        "points": [
+          "Precise, sealed installations",
+          "Energy-efficient options",
+          "Interior and exterior doors",
+          "Trim and finishing included"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we install",
+        "title": "Windows And Doors For Homes And Businesses",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Residential Windows & Doors",
+            "text": "Elegant windows and doors that make your home brighter, quieter and more efficient.",
+            "list": [
+              "Replacement windows",
+              "Entry and patio doors",
+              "Interior doors",
+              "Trim and casing"
+            ],
+            "image": "/images/services/extra/windows-2.jpg"
+          },
+          {
+            "tag": "Commercial",
+            "title": "Commercial Windows & Doors",
+            "text": "Reliable solutions focused on durability, energy efficiency and clean execution that improve aesthetics, security and functionality.",
+            "list": [
+              "Storefront and glass doors",
+              "Office doors and frames",
+              "Commercial windows",
+              "Secure entrances"
+            ],
+            "image": "/images/services/commercial/windows-doors.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Window & Door Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "exterior",
+    "title": "Roofing & Gutters",
+    "slug": "roofing-gutters",
+    "image": "/images/services/residential/roofing-gutters.jpg",
+    "summary": "Durable roofing and gutter installations and repairs that protect your home from the elements.",
+    "audiences": [
+      "residential"
+    ],
+    "legacySlugs": [
+      "residential-roofing-and-gutters"
+    ],
+    "content": {
+      "seo": {
+        "title": "Roofing & Gutters in Maryland & D.C. | LACE Construction",
+        "description": "Roofing and gutter installation and repairs for homes in Maryland and Washington, D.C. Durable materials and reliable workmanship. Free estimates."
+      },
+      "hero": {
+        "background": "/images/services/residential/roofing-gutters.jpg",
+        "title": "Roofing & Gutters"
+      },
+      "intro": {
+        "eyebrow": "Exterior & Outdoor",
+        "title": "Protect Your Home From The Top Down",
+        "paragraphs": [
+          "We deliver reliable roofing and gutter solutions designed to protect your home and withstand the elements.",
+          "Whether you need repairs, a new roof for an addition, or gutters that move water away from your foundation, we use quality materials and careful installation."
+        ],
+        "image": "/images/services/extra/roofing-2.jpg",
+        "points": [
+          "Roof installations and repairs",
+          "Roofing for additions",
+          "Gutters and downspouts",
+          "Quality materials"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we do",
+        "title": "Roofing And Gutter Services",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Roofing",
+            "text": "Durable roofing installed to protect your home for years to come.",
+            "list": [
+              "New roofs and replacements",
+              "Roof repairs",
+              "Roofs for home additions",
+              "Flashing and ventilation"
+            ],
+            "image": "/images/services/extra/roofing-2.jpg"
+          },
+          {
+            "tag": "Residential",
+            "title": "Gutters",
+            "text": "Well-installed gutters keep water away from your roof, walls and foundation.",
+            "list": [
+              "Gutter installation",
+              "Downspouts",
+              "Gutter repairs",
+              "Drainage away from the foundation"
+            ],
+            "image": "/images/services/residential/roofing-gutters.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Roofing Projects",
+        "photos": []
+      }
+    }
+  },
+  {
+    "category": "exterior",
+    "title": "Decks, Porches & Patios",
+    "slug": "decks-porches-patios",
+    "image": "/images/services/residential/deck.jpg",
+    "summary": "Custom decks, porches, patios and screened enclosures for outdoor living.",
+    "audiences": [
+      "residential"
+    ],
+    "legacySlugs": [
+      "residential-deck-lace-construction",
+      "residential-porch-service",
+      "residential-patios-screened-windows"
+    ],
+    "content": {
+      "seo": {
+        "title": "Decks, Porches & Patios in Maryland & D.C. | LACE Construction",
+        "description": "Custom deck construction, porches, patios and screened windows. Durable outdoor living spaces built by a licensed contractor in Maryland and D.C."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/deck/01.jpg",
+        "title": "Decks, Porches & Patios"
+      },
+      "intro": {
+        "eyebrow": "Exterior & Outdoor",
+        "title": "Outdoor Living Spaces You Will Enjoy Every Day",
+        "paragraphs": [
+          "We design and build durable custom decks, porches and patios tailored to your outdoor space and lifestyle.",
+          "From initial design to final build, we focus on quality materials, precise installation and long-term durability to create inviting spaces for relaxing and entertaining that add value to your home."
+        ],
+        "image": "/images/services/extra/deck-2.jpg",
+        "points": [
+          "Custom designs",
+          "Durable materials",
+          "Permits handled",
+          "Built for long-term use"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Outdoor Projects",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Decks",
+            "text": "Custom decks built with quality materials and precise installation.",
+            "list": [
+              "New decks",
+              "Deck footings and framing",
+              "Railings and stairs",
+              "Deck replacements"
+            ],
+            "image": "/images/services/residential/deck.jpg"
+          },
+          {
+            "tag": "Residential",
+            "title": "Porches",
+            "text": "Custom porches with thoughtful details that combine comfort, functionality and curb appeal.",
+            "list": [
+              "Front porches",
+              "Covered porches",
+              "Columns, railings and steps",
+              "Porch rebuilds"
+            ],
+            "image": "/images/services/residential/porch.jpg"
+          },
+          {
+            "tag": "Residential",
+            "title": "Patios & Screened Windows",
+            "text": "Patios and screened enclosures designed for comfort, airflow and enjoyment of your outdoor space.",
+            "list": [
+              "Patios",
+              "Screened porches and windows",
+              "Outdoor sitting areas",
+              "Walkways and connections"
+            ],
+            "image": "/images/services/residential/patios-screened-windows.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Deck Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/deck/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/deck/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/deck/04.jpg"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "category": "exterior",
+    "title": "Concrete & Fences",
+    "slug": "concrete-fences",
+    "image": "/images/services/residential/concrete.jpg",
+    "summary": "Driveways, walkways, patios and slabs, plus fences for privacy, safety and curb appeal.",
+    "audiences": [
+      "residential"
+    ],
+    "legacySlugs": [
+      "residential-concrete-service",
+      "residential-fences-services"
+    ],
+    "content": {
+      "seo": {
+        "title": "Concrete & Fences in Maryland & D.C. | LACE Construction",
+        "description": "Concrete driveways, walkways, patios, slabs and foundations, plus residential fence installation in Maryland and Washington, D.C. Free estimates."
+      },
+      "hero": {
+        "background": "/images/gallery/projects/concrete/01.jpg",
+        "title": "Concrete & Fences"
+      },
+      "intro": {
+        "eyebrow": "Exterior & Outdoor",
+        "title": "Strong Foundations And Secure Boundaries",
+        "paragraphs": [
+          "Improve your property with concrete work designed for strength, durability and clean finishes, from driveways and walkways to patios and slabs.",
+          "We also design and install durable, visually appealing fences that improve privacy, safety and curb appeal."
+        ],
+        "image": "/images/services/extra/concrete-2.jpg",
+        "points": [
+          "Driveways and walkways",
+          "Patios and slabs",
+          "Privacy and security fences",
+          "Clean, precise finishes"
+        ]
+      },
+      "offerings": {
+        "eyebrow": "What we build",
+        "title": "Concrete And Fence Services",
+        "blocks": [
+          {
+            "tag": "Residential",
+            "title": "Concrete",
+            "text": "Precise installation and long-lasting results that enhance both functionality and curb appeal.",
+            "list": [
+              "Driveways",
+              "Sidewalks and walkways",
+              "Patios",
+              "Slabs and foundations"
+            ],
+            "image": "/images/services/residential/concrete.jpg"
+          },
+          {
+            "tag": "Residential",
+            "title": "Fences",
+            "text": "Fence solutions tailored to your needs, built to be durable, functional and good-looking.",
+            "list": [
+              "Privacy fences",
+              "Security fences",
+              "Gates",
+              "Fence repairs and replacements"
+            ],
+            "image": "/images/services/residential/fences.jpg"
+          }
+        ]
+      },
+      "photos": {
+        "eyebrow": "Our work",
+        "title": "Concrete Projects",
+        "photos": [
+          {
+            "image": "/images/gallery/projects/concrete/02.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/concrete/03.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/concrete/04.jpg"
+          },
+          {
+            "image": "/images/gallery/projects/concrete/05.png"
+          }
+        ]
+      }
+    }
+  }
+]

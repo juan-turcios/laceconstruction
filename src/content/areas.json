@@ -1,0 +1,198 @@
+{
+  "seo": {
+    "title": "Areas We Serve: Maryland & Washington, D.C. | LACE Construction",
+    "description": "Residential and commercial remodeling and construction across Maryland and Washington, D.C., with services in Virginia coming soon. Free estimates."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Areas We Serve"
+  },
+  "intro": {
+    "eyebrow": "Areas we serve",
+    "title": "Construction & Remodeling In Maryland, Washington, D.C. & Virginia",
+    "text": "From our base in Maryland, **LACE Construction LLC** serves homeowners and businesses across Maryland and Washington, D.C. with licensed, insured and experienced crews. We are expanding to Virginia soon. Choose your area to see the services, cities and licenses that apply to your project."
+  },
+  "regionsHeader": {
+    "eyebrow": "Choose your area",
+    "title": "Where We Work",
+    "buttonLabel": "Learn more",
+    "otherAreasLabel": "Other areas we serve:"
+  },
+  "dc": {
+    "name": "Washington, D.C.",
+    "statusLabel": "Licensed & Insured",
+    "comingSoon": false,
+    "image": "/images/gallery/kitchen-remodeling.jpg",
+    "summary": "Residential remodeling and commercial build-outs across the District, fully licensed by the D.C. Business Licensing Division.",
+    "seo": {
+      "title": "Remodeling Contractor in Washington, D.C. | LACE Construction",
+      "description": "Licensed and insured remodeling contractor in Washington, D.C.: kitchens, bathrooms, basements, additions and commercial spaces. Request a free estimate."
+    },
+    "heroTitle": "Construction & Remodeling In Washington, D.C.",
+    "eyebrow": "Washington, D.C.",
+    "title": "Your Licensed Contractor In The District",
+    "paragraphs": [
+      "**LACE Construction LLC** brings more than 20 years of experience to homes and businesses in Washington, D.C. We handle everything from kitchen and bathroom remodels to basements, additions and complete commercial build-outs.",
+      "We hold a D.C. business license and carry liability insurance, so your project is done the right way — with clear communication, on-time delivery and budget control from start to finish."
+    ],
+    "button": {
+      "label": "Get a Free Estimate",
+      "href": "/request-a-free-quote/"
+    },
+    "highlights": [
+      {
+        "title": "Licensed In D.C.",
+        "text": "Registered with the D.C. Business Licensing Division and covered by liability insurance."
+      },
+      {
+        "title": "Residential & Commercial",
+        "text": "Row homes, condos, offices, daycares and retail spaces of every size."
+      },
+      {
+        "title": "Permit-Ready Work",
+        "text": "We coordinate with architects and engineers to keep every project compliant."
+      }
+    ],
+    "citiesEyebrow": "Neighborhoods",
+    "citiesTitle": "Serving Neighborhoods Across Washington, D.C.",
+    "cities": [
+      "Northwest D.C.",
+      "Northeast D.C.",
+      "Southeast D.C.",
+      "Southwest D.C.",
+      "Capitol Hill",
+      "Georgetown",
+      "Petworth",
+      "Brookland",
+      "Columbia Heights",
+      "Navy Yard"
+    ],
+    "servicesEyebrow": "Our services in D.C.",
+    "servicesTitle": "What We Build In Washington, D.C.",
+    "licenseGroup": "Washington, D.C."
+  },
+  "maryland": {
+    "name": "Maryland",
+    "statusLabel": "Licensed & Insured",
+    "comingSoon": false,
+    "image": "/images/gallery/home-addition.jpg",
+    "summary": "Our home base. Home additions, remodeling and commercial projects, licensed by the Maryland Home Improvement Commission.",
+    "seo": {
+      "title": "Remodeling Contractor in Maryland | LACE Construction",
+      "description": "Licensed Maryland contractor based in Gaithersburg: home additions, kitchen, bathroom and basement remodeling, and commercial construction. Free estimates."
+    },
+    "heroTitle": "Construction & Remodeling In Maryland",
+    "eyebrow": "Maryland",
+    "title": "Building And Remodeling Across Maryland",
+    "paragraphs": [
+      "Maryland is our home base. For over 20 years, **LACE Construction LLC** has helped Maryland families and businesses with home additions, kitchens, bathrooms, basements, decks and commercial spaces.",
+      "We are licensed by the Maryland Home Improvement Commission and fully insured. Our team manages design, planning and execution so you get quality work, on time and on budget."
+    ],
+    "button": {
+      "label": "Get a Free Estimate",
+      "href": "/request-a-free-quote/"
+    },
+    "highlights": [
+      {
+        "title": "MHIC Licensed",
+        "text": "Licensed by the Maryland Home Improvement Commission since 2017, plus construction firm license."
+      },
+      {
+        "title": "Home Additions Experts",
+        "text": "New rooms, bathrooms, sunrooms and second stories built to last."
+      },
+      {
+        "title": "Local Team",
+        "text": "Based in Maryland, so we respond fast and know local permits and requirements."
+      }
+    ],
+    "citiesEyebrow": "Cities",
+    "citiesTitle": "Serving Communities Across Maryland",
+    "cities": [
+      "Gaithersburg",
+      "Rockville",
+      "Germantown",
+      "Silver Spring",
+      "Bethesda",
+      "Potomac",
+      "Olney",
+      "Wheaton",
+      "College Park",
+      "Hyattsville",
+      "Riverdale",
+      "Bowie",
+      "Laurel",
+      "Greenbelt"
+    ],
+    "servicesEyebrow": "Our services in Maryland",
+    "servicesTitle": "What We Build In Maryland",
+    "licenseGroup": "Maryland"
+  },
+  "virginia": {
+    "name": "Virginia",
+    "statusLabel": "Coming Soon",
+    "comingSoon": true,
+    "image": "/images/gallery/basement-remodeling.jpg",
+    "summary": "We are completing our licensing process to bring our construction and remodeling services to Virginia.",
+    "seo": {
+      "title": "Remodeling in Virginia (Coming Soon) | LACE Construction",
+      "description": "LACE Construction LLC is expanding its residential and commercial construction and remodeling services to Virginia. Contact us to learn more."
+    },
+    "heroTitle": "Construction & Remodeling In Virginia",
+    "eyebrow": "Virginia — Coming soon",
+    "title": "Expanding Our Services To Virginia",
+    "paragraphs": [
+      "**LACE Construction LLC** is expanding its construction and remodeling services to Virginia. With over 20 years of experience, we provide residential and commercial construction, home remodeling, and new home building services.",
+      "We are currently completing our licensing process to operate in Virginia, ensuring full compliance with local regulations. Soon, we will offer high-quality construction solutions with reliable timelines, professional workmanship, and transparent communication."
+    ],
+    "button": {
+      "label": "Contact Us",
+      "href": "/contact/"
+    },
+    "highlights": [
+      {
+        "title": "Licensing In Progress",
+        "text": "We are completing the Virginia licensing process to operate in full compliance."
+      },
+      {
+        "title": "Same Quality",
+        "text": "The same team, standards and communication our Maryland and D.C. clients know."
+      },
+      {
+        "title": "Plan Ahead",
+        "text": "Contact us now to talk about your project and be the first on our schedule."
+      }
+    ],
+    "citiesEyebrow": "Coming soon",
+    "citiesTitle": "Areas We Plan To Serve In Virginia",
+    "cities": [
+      "Arlington",
+      "Alexandria",
+      "Fairfax",
+      "Falls Church",
+      "McLean"
+    ],
+    "servicesEyebrow": "Services coming to Virginia",
+    "servicesTitle": "What We Will Build In Virginia",
+    "licenseGroup": "",
+    "comingSoonNote": "**Virginia licensing in progress.** We will announce here as soon as we are licensed to start projects in Virginia."
+  },
+  "cta": {
+    "background": "/images/home/cta-bg.jpg",
+    "eyebrow": "Free estimate",
+    "title": "Ready To Start Your Home Or Commercial Project?",
+    "text": "Tell us about your project and get a free estimate from a licensed and insured team with over 20 years of experience.",
+    "buttons": [
+      {
+        "label": "Call Now",
+        "href": "tel:+13015416439",
+        "variant": "secondary"
+      },
+      {
+        "label": "Request a free estimate now!",
+        "href": "/request-a-free-quote/",
+        "variant": "accent"
+      }
+    ]
+  }
+}

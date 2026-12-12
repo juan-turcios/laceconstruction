@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "Search | LACE Construction",
+    "description": "Search LACE Construction services, projects and pages."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Search"
+  },
+  "labels": {
+    "placeholder": "Search services, projects and pages...",
+    "button": "Search",
+    "resultsFor": "Results for",
+    "resultCount": "results",
+    "noQuery": "Type what you are looking for, or try one of these searches:",
+    "noResults": "We couldn't find anything for that search. Try another word or one of these searches:",
+    "suggestions": [
+      "Kitchen",
+      "Bathroom",
+      "Basement",
+      "Additions",
+      "Deck",
+      "Commercial",
+      "Electrical",
+      "Flooring"
+    ],
+    "browseLabel": "Browse all services",
+    "serviceType": "Service",
+    "pageType": "Page",
+    "projectType": "Project"
+  }
+}

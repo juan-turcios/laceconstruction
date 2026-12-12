@@ -1,0 +1,54 @@
+{
+  "seo": {
+    "title": "Review Our Services | LACE Construction",
+    "description": "Share your experience with LACE Construction LLC. Rate our work, tell us what you liked and add photos of your project."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Review Our Services"
+  },
+  "form": {
+    "eyebrow": "Loved Our Work?",
+    "ratingTitle": "How would you rate your overall experience with Lace Construction LLC.?",
+    "ratingLabels": [
+      "Poor",
+      "Fair",
+      "Good",
+      "Very good",
+      "Excellent"
+    ],
+    "highlightsTitle": "What did you like about working with Lace Construction LLC.?",
+    "highlightsHint": "Choose up to three items.",
+    "highlights": [
+      "Responsiveness",
+      "Punctuality",
+      "Work Quality",
+      "Professionalism",
+      "Value"
+    ],
+    "bodyPlaceholder": "Write about your experience",
+    "photosLabel": "Add Photos (optional, up to 8)",
+    "photosButton": "Add photos",
+    "termsText": "By clicking Submit you agree to our",
+    "privacyLabel": "Privacy Policy",
+    "continueLabel": "Submit",
+    "infoTitle": "Enter your information",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address",
+    "privacyNote": "We will not share your last name or email address.",
+    "backLabel": "Back",
+    "submitLabel": "Submit",
+    "sendingLabel": "Sending...",
+    "missingRating": "Please select a rating.",
+    "missingBody": "Please write about your experience.",
+    "errorMessage": "Something went wrong. Please try again.",
+    "thankYouTitle": "Thank you for your review of Lace Construction LLC.",
+    "thankYouText": "Your feedback means a lot to us and helps us continue improving our services. We truly appreciate your feedback and the time you took to share it.",
+    "copyLabel": "Copy website link",
+    "copiedLabel": "Link copied!",
+    "emailShareLabel": "Share by email",
+    "facebookLabel": "Share on Facebook",
+    "finishLabel": "Finish"
+  }
+}

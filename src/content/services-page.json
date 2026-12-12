@@ -1,0 +1,91 @@
+{
+  "seo": {
+    "title": "Construction & Remodeling Services | LACE Construction",
+    "description": "Residential and commercial construction in Maryland and D.C.: additions, kitchens, bathrooms, basements, framing, electrical, plumbing, finishes and more."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Our Services"
+  },
+  "intro": {
+    "eyebrow": "Our Services",
+    "title": "Residential & Commercial Construction Services",
+    "paragraphs": [
+      "**LACE Construction** provides residential and commercial construction services, including renovations, additions, and carpentry projects.",
+      "With over two decades of industry experience, we deliver customized solutions focused on efficient planning, clear execution, and consistent quality."
+    ]
+  },
+  "groups": {
+    "allLabel": "All services",
+    "residentialLabel": "Residential",
+    "commercialLabel": "Commercial",
+    "buttonLabel": "Learn more",
+    "remodeling": {
+      "title": "Remodeling & Additions",
+      "text": "Grow and transform your space: additions, basements, kitchens, bathrooms and commercial build-outs."
+    },
+    "systems": {
+      "title": "Structure & Systems",
+      "text": "The essentials behind every project, built safe and code-compliant."
+    },
+    "interior": {
+      "title": "Interior Finishes",
+      "text": "Carpentry, walls, paint, floors, tile and openings with clean, lasting finishes."
+    },
+    "exterior": {
+      "title": "Exterior & Outdoor",
+      "text": "Protect your property and enjoy more of your outdoor space."
+    }
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "From First Call To Final Walkthrough",
+    "steps": [
+      {
+        "title": "Free Consultation",
+        "text": "We visit your property, listen to your goals and give you a clear, free estimate."
+      },
+      {
+        "title": "Design & Permits",
+        "text": "We coordinate with architects and engineers and handle the required permits."
+      },
+      {
+        "title": "Construction",
+        "text": "Our licensed, insured team builds with clear communication and on-time delivery."
+      },
+      {
+        "title": "Final Walkthrough",
+        "text": "We review every detail with you so the result matches what we planned together."
+      }
+    ]
+  },
+  "detail": {
+    "quoteLabel": "Get a Free Estimate",
+    "quoteHref": "/request-a-free-quote/",
+    "callLabel": "Call +1 (301) 541-6439",
+    "callHref": "tel:+13015416439",
+    "residentialTag": "Residential",
+    "commercialTag": "Commercial",
+    "relatedEyebrow": "Related services",
+    "relatedTitle": "You May Also Need",
+    "allServicesLabel": "View all services"
+  },
+  "cta": {
+    "background": "/images/home/cta-bg.jpg",
+    "eyebrow": "Ready to start?",
+    "title": "Tell Us About Your Project And Get A Free Estimate",
+    "text": "Licensed and insured in Maryland and Washington, D.C., with over 20 years of experience in residential and commercial construction.",
+    "buttons": [
+      {
+        "label": "Call Now",
+        "href": "tel:+13015416439",
+        "variant": "secondary"
+      },
+      {
+        "label": "Request a free estimate now!",
+        "href": "/request-a-free-quote/",
+        "variant": "accent"
+      }
+    ]
+  }
+}

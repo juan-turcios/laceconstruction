@@ -1,26 +1,173 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Paleta y tipografías tomadas del "Global Kit" de Elementor del sitio original */
+@theme {
+  --color-primary: #0c40c1;
+  --color-secondary: #008acd;
+  --color-accent: #00b709;
+  --color-navy: #012875;
+  --color-text: #212121;
+  --color-heading: #222222;
+  --color-dark: #191b1c;
+  --color-light: #f3f5f9;
+  --color-border: #e5e5e5;
+  --color-footer-text: #324a6d;
+  --color-footer-bg: #f7f7f7;
+  --color-star: #2eb67d;
+  --color-avatar: #bfb452;
+
+  --font-inter: var(--font-inter-family), sans-serif;
+  --font-vietnam: var(--font-vietnam-family), sans-serif;
+
+  --shadow-card: -1.2px 6.9px 25px 0 rgb(0 0 0 / 0.07);
+  --shadow-header: 0 5px 30px 0 rgb(0 0 0 / 0.1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-dark);
+  font-family: var(--font-vietnam);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Etiqueta pequeña con líneas a los lados ("REMODELING & CONSTRUCTION EXPERTS") */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-inter);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+.eyebrow::before,
+.eyebrow::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: currentColor;
+}
+.eyebrow--left::after {
+  display: none;
+}
+.eyebrow--plain::before,
+.eyebrow--plain::after {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Ocultar barra de scroll en carruseles */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================================================
+   Detalles del navegador (selección, foco, títulos)
+   ============================================================ */
+::selection {
+  background: var(--color-primary);
+  color: #fff;
+}
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* ============================================================
+   Movimiento
+   - Entrada del Home y de las portadas: CSS puro al cargar.
+   - Aparición al hacer scroll: RevealObserver (Web Animations API).
+   ============================================================ */
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+    filter: blur(6px);
+  }
+}
+@keyframes rise-soft {
+  from {
+    opacity: 0;
+    translate: 0 16px;
+  }
+}
+@keyframes settle {
+  from {
+    scale: 1.12;
+  }
+}
+@keyframes draw-line {
+  from {
+    scale: 0 1;
+  }
+}
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+  }
+}
+
+/* Entradas al cargar la página; --d = retraso */
+.motion-rise {
+  animation: rise 0.9s var(--ease-out) backwards;
+  animation-delay: var(--d, 0s);
+}
+.motion-settle {
+  animation: settle 1.8s var(--ease-out) backwards;
+}
+.motion-lines::before,
+.motion-lines::after {
+  animation: draw-line 0.8s var(--ease-out) 0.15s backwards;
+}
+.motion-lines::before {
+  transform-origin: right;
+}
+.motion-lines::after {
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  /* Sin desplazamientos ni zoom: solo un fundido corto que mantiene el orden de aparición */
+  .motion-rise {
+    animation: fadeIn 0.4s ease backwards;
+    animation-delay: var(--d, 0s);
+  }
+  .motion-settle,
+  .motion-lines::before,
+  .motion-lines::after {
+    animation: none;
+  }
 }

@@ -1,0 +1,178 @@
+{
+  "topbar": {
+    "emails": [
+      "lace.8028@gmail.com",
+      "laceconstructionllc@gmail.com"
+    ],
+    "address": "25601 Jarl Dr, Gaithersburg, MD 20882, EE. UU.",
+    "facebook": "https://www.facebook.com/LACEconstructionLLC",
+    "instagram": ""
+  },
+  "header": {
+    "phoneLabel": "Call anytime",
+    "phoneDisplay": "+1 (301) 541-6439",
+    "phoneTel": "+13015416439",
+    "residential": {
+      "label": "Residential",
+      "href": "/services/#residential"
+    },
+    "commercial": {
+      "label": "Commercial",
+      "href": "/services/#commercial"
+    },
+    "licensedText": "Licensed and Insured",
+    "licensedAreas": "M.D. and D.C.",
+    "estimate": {
+      "label": "Get a Free Remodeling Estimate",
+      "href": "/request-a-free-quote/"
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about-lace-construction/"
+    },
+    {
+      "label": "Services",
+      "href": "/services/",
+      "mega": "services"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/"
+    },
+    {
+      "label": "Licenses",
+      "href": "/licenses/"
+    },
+    {
+      "label": "Areas we serve",
+      "href": "/areas-we-serve/",
+      "children": [
+        {
+          "label": "DC",
+          "href": "/areas-we-serve/washington-dc/"
+        },
+        {
+          "label": "Maryland",
+          "href": "/areas-we-serve/maryland/"
+        },
+        {
+          "label": "Virginia",
+          "href": "/areas-we-serve/virginia/"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    }
+  ],
+  "megaMenuTitles": {
+    "remodeling": "Remodeling & Additions",
+    "systems": "Structure & Systems",
+    "interior": "Interior Finishes",
+    "exterior": "Exterior & Outdoor",
+    "allLabel": "View all services"
+  },
+  "floatingMenu": {
+    "email": "mailto:lace.8028@gmail.com",
+    "estimate": "/request-a-free-quote/",
+    "phone": "tel:+13015416439",
+    "whatsapp": "https://wa.link/1o0mrg",
+    "emailLabel": "Email Us",
+    "estimateLabel": "Request a free Estimate",
+    "phoneLabel": "Call Us",
+    "whatsappLabel": "WhatsApp Us",
+    "toggleLabel": "Contact Us"
+  },
+  "footer": {
+    "about": "LACE Construction LLC, led by owner Luis Elvir, is a professional construction and remodeling company serving Maryland, Washington, D.C., and surrounding areas. With proven experience, we are dedicated to the design, planning, and management of residential and commercial spaces of all types.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      {
+        "label": "About",
+        "href": "/about-lace-construction/"
+      },
+      {
+        "label": "Services",
+        "href": "/services/",
+        "children": [
+          {
+            "label": "Residential Services",
+            "href": "/services/#residential"
+          },
+          {
+            "label": "Commercial Services",
+            "href": "/services/#commercial"
+          }
+        ]
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery/"
+      },
+      {
+        "label": "License",
+        "href": "/licenses/"
+      },
+      {
+        "label": "Areas we serve",
+        "href": "/areas-we-serve/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ],
+    "contactTitle": "Get In Touch",
+    "email": "lace.8028@gmail.com",
+    "phoneDisplay": "(301)5416439",
+    "phoneTel": "+13015416439",
+    "copyright": "© All Rights Reserved."
+  },
+  "experienceBadge": {
+    "number": "20+",
+    "line1": "Years of",
+    "line2": "experience"
+  },
+  "searchBox": {
+    "placeholder": "Search..."
+  },
+  "formMessages": {
+    "required": "Please fill in all required fields with valid information.",
+    "reviewRequired": "Please complete the rating, your review, first name and a valid email.",
+    "fieldRequired": "This field is required.",
+    "nameInvalid": "Please use letters only (2 to 50 characters).",
+    "emailInvalid": "Please enter a valid email address (e.g. name@example.com).",
+    "phoneInvalid": "Please enter a valid phone number (10 digits, e.g. 301-555-0123).",
+    "zipInvalid": "Please enter a valid 5-digit ZIP code (e.g. 20877).",
+    "textInvalid": "Please enter at least 2 characters, including letters.",
+    "messageTooShort": "Please write at least 10 characters."
+  },
+  "business": {
+    "name": "LACE Construction LLC",
+    "description": "Licensed and insured general contractor in Gaithersburg, Maryland, with 20+ years of residential and commercial remodeling and construction experience in Maryland and Washington, D.C.",
+    "logo": "/images/brand/logo.png",
+    "image": "/images/home/hero-bg.jpg",
+    "streetAddress": "25601 Jarl Dr",
+    "city": "Gaithersburg",
+    "region": "MD",
+    "postalCode": "20882",
+    "country": "US",
+    "areaServed": [
+      "Maryland",
+      "Washington, D.C."
+    ],
+    "openingHours": [],
+    "priceRange": "$$"
+  }
+}

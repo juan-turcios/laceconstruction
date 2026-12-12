@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Contact Us in Gaithersburg, MD | LACE Construction",
+    "description": "Contact LACE Construction LLC in Gaithersburg, MD. Call +1 (301) 541-6439 or send us a message about your remodeling project in Maryland or D.C."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Contact"
+  },
+  "form": {
+    "eyebrow": "Get in Touch",
+    "title": "Looking For Help? Contact Us",
+    "fields": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Your Message"
+    },
+    "submitLabel": "Send",
+    "sendingLabel": "Sending...",
+    "successMessage": "Thank you! Your message has been sent. We will get back to you soon.",
+    "errorMessage": "Your message could not be sent. Please try again or call us."
+  },
+  "info": {
+    "addressTitle": "Address",
+    "addressLines": [
+      "25601 Jarl Dr,",
+      "Gaithersburg, MD 20882,",
+      "EE.UU."
+    ],
+    "emailTitle": "E-Mail",
+    "emails": [
+      "laceconstructionllc@gmail.com",
+      "lace.8028@gmail.com",
+      "contact@laceconstructionllc.com"
+    ],
+    "phoneTitle": "Phone",
+    "phones": [
+      {
+        "label": "Luis Elvir:",
+        "display": "+1 (301) 541-6439",
+        "tel": "+13015416439"
+      },
+      {
+        "label": "Oficina:",
+        "display": "+1 (240) 960-6050",
+        "tel": "+12409606050"
+      }
+    ]
+  }
+}

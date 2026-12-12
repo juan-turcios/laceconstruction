@@ -1,0 +1,166 @@
+{
+  "seo": {
+    "title": "Remodeling & Construction Projects | LACE Construction",
+    "description": "See our recent kitchen, bathroom, basement, addition and commercial projects in Maryland and Washington, D.C. Real work by LACE Construction LLC."
+  },
+  "hero": {
+    "background": "/images/about/hero-bg.jpg",
+    "title": "Our Best Recent Projects"
+  },
+  "projects": {
+    "eyebrow": "Project Gallery Examples",
+    "title": "Browse Our Completed Projects",
+    "searchPlaceholder": "search ..",
+    "noResults": "No Results",
+    "filters": [
+      {
+        "label": "All",
+        "value": "all"
+      },
+      {
+        "label": "Residential",
+        "value": "residential"
+      },
+      {
+        "label": "Commercial",
+        "value": "commercial"
+      },
+      {
+        "label": "Additions",
+        "value": "additions"
+      }
+    ]
+  },
+  "workInProgress": {
+    "eyebrow": "Currently Building",
+    "title": "Work in Progress",
+    "photos": [
+      {
+        "image": "/images/gallery/work-in-progress/01.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/02.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/03.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/04.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/05.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/06.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/07.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/08.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/09.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/10.jpg"
+      },
+      {
+        "image": "/images/gallery/work-in-progress/11.jpg"
+      }
+    ]
+  },
+  "additions": {
+    "eyebrow": "Home Additions",
+    "title": "Additions",
+    "photos": [
+      {
+        "image": "/images/gallery/additions/01.png"
+      },
+      {
+        "image": "/images/gallery/additions/02.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/03.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/04.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/05.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/06.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/07.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/08.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/09.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/10.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/11.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/12.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/13.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/14.jpg"
+      },
+      {
+        "image": "/images/gallery/additions/15.png"
+      }
+    ]
+  },
+  "luxuryBathrooms": {
+    "eyebrow": "Bathroom Remodeling",
+    "title": "Luxury Bathrooms",
+    "photos": [
+      {
+        "image": "/images/gallery/luxury-bathrooms/01.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/02.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/03.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/04.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/05.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/06.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/07.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/08.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/09.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/10.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/11.jpg"
+      },
+      {
+        "image": "/images/gallery/luxury-bathrooms/12.jpg"
+      }
+    ]
+  }
+}
