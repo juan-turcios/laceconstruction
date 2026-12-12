@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import Image from "next/image";
 import { requireAdmin } from "@/lib/admin/auth";
 import { logout } from "../actions";
-import AdminNav from "@/components/admin/AdminNav";
+import AdminNav, { NavLinks } from "@/components/admin/AdminNav";
 
 export const metadata: Metadata = { title: "Admin - LACE Construction", robots: { index: false } };
 
@@ -39,7 +39,7 @@ export default function PanelLayout({ children }: LayoutProps<"/admin">) {
           <Image src="/images/brand/logo.png" alt="" width={48} height={33} className="rounded bg-white p-0.5" />
           <span className="font-inter text-sm font-semibold text-white">Administración</span>
         </div>
-        <Suspense fallback={<AdminNav />}>
+        <Suspense fallback={<NavLinks />}>
           <NavWithBadges />
         </Suspense>
         <Suspense fallback={<div className="mt-auto h-12" />}>

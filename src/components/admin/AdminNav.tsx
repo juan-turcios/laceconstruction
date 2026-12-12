@@ -24,10 +24,17 @@ const LINKS = [
   { href: "/admin/messages/", label: "Mensajes", icon: FaEnvelopeOpenText },
 ];
 
+type Badges = Record<string, number>;
+
+// Menú con la opción actual resaltada (lee la URL, por eso va dentro de <Suspense>)
 // badges: número junto a una opción del menú (href → cantidad), ej. mensajes sin leer
-export default function AdminNav({ badges = {} }: { badges?: Record<string, number> }) {
+export default function AdminNav({ badges }: { badges?: Badges }) {
   const pathname = usePathname();
-  const current = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return <NavLinks current={pathname.endsWith("/") ? pathname : `${pathname}/`} badges={badges} />;
+}
+
+// Menú sin leer la URL: sirve como versión provisional mientras carga el de arriba
+export function NavLinks({ current = "", badges = {} }: { current?: string; badges?: Badges }) {
   return (
     <nav className="flex gap-1 overflow-x-auto md:flex-col">
       {LINKS.map(({ href, label, icon: Icon }) => {
