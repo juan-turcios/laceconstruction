@@ -37,12 +37,15 @@ export function pageMetadata(seo: Seo, path: string, image?: string, extra: Meta
 // Negocio local (contratista general): nombre, dirección, teléfono, zonas, redes. Va en todas las páginas.
 export function businessJsonLd(site: SiteContent) {
   const b = site.business;
-  const sameAs = [site.topbar.facebook, site.topbar.instagram].filter(Boolean);
+  // Perfiles en otros sitios (Google, Yelp, Thumbtack...): le confirman a Google que todos son la misma empresa
+  const sameAs = [...new Set([site.topbar.facebook, site.topbar.instagram, ...(b.profiles ?? [])].map((u) => u?.trim()).filter(Boolean))];
   return {
     "@context": "https://schema.org",
     "@type": "GeneralContractor",
     "@id": BUSINESS_ID,
     name: b.name,
+    // Variantes del nombre con que la gente busca la empresa
+    alternateName: [SITE_NAME, "Lace Construction LLC"].filter((n) => n !== b.name),
     description: b.description,
     url: `${SITE_URL}/`,
     logo: absoluteUrl(b.logo),

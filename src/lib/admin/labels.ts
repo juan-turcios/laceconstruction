@@ -235,6 +235,7 @@ const CONTEXT_LABELS: Record<string, Record<string, string>> = {
     areaServed: "Zonas donde trabajan",
     openingHours: "Horario de atención",
     priceRange: "Rango de precios ($, $, $$)",
+    profiles: "Perfiles en otros sitios (Google Business, Yelp, Thumbtack, BBB...): un enlace por renglón",
   },
   // Botones flotantes: enlace de cada botón, texto al pasar el mouse y botón "Contact Us" del celular
   floatingMenu: {

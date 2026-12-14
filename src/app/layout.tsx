@@ -18,7 +18,6 @@ export const metadata: Metadata = {
   },
   applicationName: SITE_NAME,
   openGraph: { type: "website", locale: "en_US", siteName: SITE_NAME, images: ["/images/home/hero-bg.jpg"] },
-  icons: { icon: "/images/brand/logo.png" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
