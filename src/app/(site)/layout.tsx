@@ -3,6 +3,7 @@ import Footer from "@/components/layout/Footer";
 import FloatingMenu from "@/components/layout/FloatingMenu";
 import JsonLd from "@/components/seo/JsonLd";
 import RevealObserver from "@/components/motion/RevealObserver";
+import { Analytics } from "@vercel/analytics/next";
 import { getServices, getSiteContent } from "@/lib/content";
 import { businessJsonLd, websiteJsonLd } from "@/lib/seo";
 
@@ -19,6 +20,8 @@ export default async function SiteLayout({ children }: LayoutProps<"/">) {
       <Footer site={site} />
       <FloatingMenu menu={site.floatingMenu} />
       <RevealObserver />
+      {/* Visitas del sitio público en Vercel (el panel /admin no se cuenta) */}
+      <Analytics />
     </div>
   );
 }
